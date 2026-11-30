@@ -2,7 +2,7 @@
 
 Alle wichtigen Informationen, Welt-Details und Hausregeln für unseren kommenden D&D 5e One-Shot in **Voltis (Neu-Meridia)**.
 
-👉 **[Hier geht es direkt zum Spielerbriefing](./Detektei-Mori/index.html)**
+👉 **[Hier geht es direkt zum Spielerbriefing](https://marvin271828.github.io/oneshot-rpg-detektei-sterling/Detektei-Sterling/index.html#/Sterling)**
 
 ## Inhalt
 * Ablauf & Sicherheitsvereinbarungen am Tisch
