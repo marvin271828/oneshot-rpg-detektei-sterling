@@ -1,0 +1,38 @@
+:root {
+  --ink: #edf9f1;
+  --mint: #55e1a4;
+  --muted: #c1d9cb;
+  --rule: #325849;
+  --paper: #0a2118;
+}
+body { background: radial-gradient(ellipse at 18% 0%, #174631, var(--paper) 63%, #071a13); }
+.reveal { color: var(--ink); font: 28px/1.39 system-ui, sans-serif; }
+.reveal .slides { text-align: left; }
+.reveal .slides > section { box-sizing: border-box; padding: 28px 64px 86px; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+.kicker { font: 600 18px/1.3 ui-monospace, monospace; color: var(--mint); letter-spacing: .075em; text-transform: uppercase; }
+h1, h2 { line-height: 1.07; letter-spacing: -.035em; margin: 14px 0 30px; }
+h1 { font-size: 104px; }
+h2 { font-size: 57px; }
+h3 { color: var(--mint); font-size: 31px; margin-bottom: 12px; }
+.opening { font: 44px/1.32 Georgia, serif; max-width: 39ch; }
+.lead { font-size: 32px; max-width: 65ch; margin-bottom: 28px; }
+.panels { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.panels > div { background: #103424; border: 1px solid var(--rule); border-radius: 12px; padding: 26px; }
+.panels p, dd { color: var(--muted); }
+dl > div { display: grid; grid-template-columns: 280px 1fr; gap: 28px; padding: 17px 0; border-top: 1px solid var(--rule); }
+dt { color: var(--mint); font-weight: 650; }
+.example, .foot { margin-top: 22px; padding-left: 20px; border-left: 3px solid var(--mint); }
+.example { font: 29px/1.4 Georgia, serif; }
+.credit { margin-top: 25px; max-width: 85ch; font-size: 23px; }
+a { color: var(--mint); text-underline-offset: .15em; }
+.reveal .controls, .reveal .progress { color: var(--mint); }
+.reveal .controls { bottom: 42px; }
+.reveal .slide-number { left: 16px; right: auto; bottom: 48px; }
+.train-stage { position: fixed; inset: auto 0 9px; height: 45px; overflow: hidden; pointer-events: none; }
+.track-line { position: absolute; inset: auto 0 6px; height: 2px; background: #388563; }
+.track-ties { position: absolute; inset: auto 0 3px; height: 3px; background: repeating-linear-gradient(90deg,#2c634d 0 7px,transparent 7px 21px); }
+.train-runner { position: absolute; bottom: 8px; width: 320px; height: 38px; animation: traverse 16s linear -4s infinite; }
+@keyframes traverse { from { transform: translateX(-320px); } to { transform: translateX(100vw); } }
+@media (prefers-reduced-motion: reduce) { .train-runner { animation: none; left: 16%; } }
+@media print { .train-stage { display: none; } }
